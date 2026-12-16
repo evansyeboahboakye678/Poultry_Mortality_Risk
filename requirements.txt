@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+imbalanced-learn
+lightgbm
+joblib
+openpyxl
+altair
+streamlit
+streamlit-option-menu
