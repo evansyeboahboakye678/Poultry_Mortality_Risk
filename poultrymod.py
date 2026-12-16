@@ -1,7 +1,7 @@
 # =====================================================================
 # Poultry Mortality Risk App
-# Run:  python -m streamlit run app.py
-# Needs in this folder: model_poultry.joblib and Smart_Poultry_Farm_Daily_Records_-_CSV.csv
+# Run:  python -m streamlit run poultrymod.py
+# Needs in this folder: model_poultry.joblib and Smart Poultry Farm Daily Records - CSV.csv
 # =====================================================================
 
 # ---------------------------------------------------------------------
@@ -25,7 +25,7 @@ from streamlit_option_menu import option_menu
 # ---------------------------------------------------------------------
 FOLDER = Path(__file__).parent
 MODEL_PATH = FOLDER / "model_poultry.joblib"
-DATA_PATH = FOLDER / "Smart_Poultry_Farm_Daily_Records_-_CSV.csv"
+DATA_PATH = FOLDER / "Smart Poultry Farm Daily Records - CSV.csv"
 
 # Colour theme (same as the notebook)
 BURNT, ORANGE, AMBER = "#C2410C", "#F97316", "#F59E0B"
@@ -200,11 +200,11 @@ with st.sidebar:
     uploaded = st.file_uploader("Use your own daily records (optional)", type=["csv", "xlsx", "xls"])
 
 if model is None:
-    st.error("Model file not found. Put **model_poultry.joblib** in the same folder as app.py.")
+    st.error("Model file not found. Put **model_poultry.joblib** in the same folder as poultrymod.py.")
     st.stop()
 raw = read_file(uploaded)
 if raw is None:
-    st.error("No data found. Put the CSV next to app.py or upload a file in the sidebar.")
+    st.error("No data found. Put the CSV next to poultrymod.py or upload a file in the sidebar.")
     st.stop()
 try:
     data = prepare(raw)
