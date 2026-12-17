@@ -52,7 +52,7 @@ st.markdown(f"""
 h1, h2, h3 {{color: {COCOA};}}
 div[data-testid="stMetric"] {{background: {CREAM}; border: 1px solid #EBD8C6; border-left: 6px solid {BURNT};
     border-radius: 10px; padding: 10px 14px;}}
-div[data-testid="stMetricLabel"] p {{color: {COCOA}; font-weight: 600;}}
+div[data-testid="stMetricLabel"] p {{color: #292929 !important; font-weight: 700 !important; opacity: 1 !important;}}
 div[data-testid="stMetricValue"] {{color: {BURNT};}}
 .card {{border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; border: 1px solid #EBD8C6;}}
 .card h4 {{margin: 0 0 6px 0;}}
@@ -244,7 +244,7 @@ if view.empty and page in ["Overview", "Risk Alerts", "House Monitor"]:
 # ---------------------------------------------------------------------
 if page == "Overview":
     st.title("Farm overview")
-    st.caption(f"{start:%d %b %Y} – {end:%d %b %Y} · {len(houses)} house(s) · simulated farm records")
+    st.caption(f"{start:%d %b %Y} – {end:%d %b %Y} · {len(houses)} house(s) · farm records")
 
     last_day = view[view["Date"] == view["Date"].max()]
     c1, c2, c3, c4, c5 = st.columns(5)
