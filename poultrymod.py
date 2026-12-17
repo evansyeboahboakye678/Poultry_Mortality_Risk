@@ -52,7 +52,7 @@ st.markdown(f"""
 h1, h2, h3 {{color: {COCOA};}}
 div[data-testid="stMetric"] {{background: {CREAM}; border: 1px solid #EBD8C6; border-left: 6px solid {BURNT};
     border-radius: 10px; padding: 10px 14px;}}
-div[data-testid="stMetricLabel"] p {{color: #292929 !important; font-weight: 700 !important; opacity: 1 !important;}}
+[data-testid="stMetricLabel"], [data-testid="stMetricLabel"] * {{color: #000000 !important; font-weight: 700 !important;}}
 div[data-testid="stMetricValue"] {{color: {BURNT};}}
 .card {{border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; border: 1px solid #EBD8C6;}}
 .card h4 {{margin: 0 0 6px 0;}}
